@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "people": 2,
+  "places": {
+    "yuan": {
+      "name": "拙政园",
+      "type": "园林",
+      "minutes": 120,
+      "price": 80,
+      "tip": "沿池岸看借景，在廊下欣赏不同角度的园景。",
+      "poi": "B020001R2Q",
+      "reminder": "出行前确认分时预约和票价。"
+    },
+    "lion": {
+      "name": "狮子林",
+      "type": "园林",
+      "minutes": 90,
+      "price": 40,
+      "tip": "太湖石假山小径转折多，请按体力选择。",
+      "poi": "B020001B0C"
+    },
+    "ping": {
+      "name": "平江路",
+      "type": "街区",
+      "minutes": 100,
+      "price": 0,
+      "tip": "沿河看小桥与街巷，午餐和茶歇可在附近自行安排。",
+      "poi": "B0FFG6OTD5"
+    },
+    "su": {
+      "name": "苏州博物馆",
+      "type": "展馆",
+      "minutes": 120,
+      "price": 0,
+      "tip": "本馆，留意建筑的光影与庭院。",
+      "poi": "B020001285",
+      "reminder": "出发前核实预约和闭馆时间。"
+    },
+    "guan": {
+      "name": "观前街",
+      "type": "街区",
+      "minutes": 60,
+      "price": 0,
+      "tip": "傍晚逛一逛老字号。",
+      "poi": "B0FFFFVXNL"
+    }
+  },
+  "id": "suzhou",
+  "title": "苏州园林一日游",
+  "date": "2027-05-15",
+  "city": "苏州",
+  "adcode": "320500",
+  "notes": [
+    "示例行程 · 门票时段、价格均需出行前核实。"
+  ],
+  "days": [
+    {
+      "title": "姑苏园林与老街",
+      "start": 540,
+      "routes": [
+        {
+          "id": "classic",
+          "name": "园林巡游",
+          "desc": "从园林走向姑苏街巷。",
+          "slots": [
+            {
+              "id": "am",
+              "options": [
+                "yuan",
+                "su"
+              ]
+            },
+            {
+              "id": "second",
+              "options": [
+                "lion"
+              ]
+            },
+            {
+              "id": "pm",
+              "options": [
+                "ping"
+              ]
+            },
+            {
+              "id": "night",
+              "options": [
+                "guan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "easy",
+          "name": "慢看姑苏",
+          "desc": "上午选一座园林，下午沿河散步。",
+          "slots": [
+            {
+              "id": "am",
+              "options": [
+                "yuan",
+                "lion",
+                "su"
+              ]
+            },
+            {
+              "id": "pm",
+              "options": [
+                "ping"
+              ]
+            },
+            {
+              "id": "night",
+              "options": [
+                "guan"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+# Example template only. Replace the user, paths and public origin before use.
+[Unit]
+Description=Xingyu Trip (private travel handbook)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=travel
+Group=travel
+WorkingDirectory=/srv/xingyu-trip
+ExecStart=/srv/xingyu-trip/runtime/node/bin/node /srv/xingyu-trip/server.mjs
+Environment=NODE_ENV=production
+Environment=TRIP_PUBLIC_ORIGIN=https://trip.example.com
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=10
+KillSignal=SIGTERM
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/srv/xingyu-trip/data
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=yes
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

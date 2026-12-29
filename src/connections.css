@@ -1,0 +1,270 @@
+.choiceOverview {
+  margin: 0 0 16px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.choiceHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 6px;
+  color: #536d65;
+  flex-wrap: wrap;
+}
+.choiceHeading b {
+  font-size: 16px;
+  color: var(--ink);
+}
+.choiceOverview button {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 23px minmax(0, 1fr) auto 74px;
+  justify-items: end;
+  text-align: left;
+  border-bottom: 1px solid #e0e9e5;
+  min-height: 42px;
+  font-size: 14px;
+}
+.choiceOverview button:hover {
+  background: #edf7f2;
+}
+.choiceLetter {
+  font-size: 12px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  width: 23px;
+  height: 23px;
+  border-radius: 7px;
+  color: #0b6e55;
+  background: #ddf0e7;
+}
+.choiceTitle {
+  justify-self: stretch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.choiceBase {
+  color: var(--green);
+  font-size: 13px;
+  padding-right: 6px;
+}
+.choiceOverview button:active {
+  transform: none;
+}
+.connections {
+  container-type: inline-size;
+  background: #f2f8f5;
+  color: #193e34;
+  border-radius: 14px;
+  margin: 14px 0;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+}
+.rideHead,
+.pieceLabel,
+.pieceData,
+.rideReset,
+.modePick,
+.totalDelta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.rideHead {
+  background: #deefe6;
+  padding: 10px 13px;
+  min-height: 44px;
+  font-size: 13px;
+  color: #155744;
+  flex-wrap: wrap;
+  row-gap: 3px;
+}
+.rideHead b {
+  font-size: 16px;
+  margin-right: auto;
+}
+.rideHead .lucide {
+  color: var(--green);
+}
+.originalMode {
+  font-weight: 600;
+  font-size: 13px;
+}
+.routePiece {
+  margin: 0 13px;
+  padding: 9px 0 11px;
+}
+.routePiece + .routePiece {
+  border-top: 1px solid #d4e5dd;
+}
+.pieceLabel {
+  font-size: 13px;
+  color: #415f56;
+  margin-bottom: 5px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 1px;
+  overflow-wrap: anywhere;
+}
+.tryBike,
+.rideReset button {
+  font-size: 12px;
+  color: #05664f;
+  min-height: 26px;
+  gap: 4px;
+}
+.tryBike:hover,
+.rideReset button:hover {
+  text-decoration: underline;
+}
+.tryBike svg.lucide,
+.rideReset svg.lucide {
+  width: 15px;
+  height: 15px;
+}
+.pieceData {
+  font-size: 14px;
+  gap: 12px;
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+.pieceData b {
+  font-size: 16px;
+  white-space: nowrap;
+  line-height: 1.35;
+}
+.segmentDistance {
+  color: #3e574e;
+  white-space: nowrap;
+}
+.modePick {
+  position: relative;
+  background: #fff;
+  color: #145a47;
+  border: 1px solid #c3dace;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 36px;
+  padding: 0 9px;
+  gap: 5px;
+}
+.modePick svg.lucide {
+  width: 16px;
+  height: 16px;
+}
+.modePick svg.lucide:nth-child(2) {
+  width: 13px;
+}
+.modePick:hover,
+.modePick:focus-within {
+  border-color: var(--green);
+  box-shadow: 0 0 0 2px #087b601c;
+}
+.modePick select {
+  position: absolute;
+  inset: 0;
+  max-width: 100%;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+}
+.difference {
+  font-style: normal;
+  border-radius: 7px;
+  font-weight: 650;
+  font-size: 13px;
+  line-height: 1.5;
+  white-space: nowrap;
+  padding: 3px 7px;
+  background: white;
+}
+.pieceData .difference,
+.pieceData small {
+  margin-left: auto;
+}
+.quicker {
+  color: #046347;
+  background: #d5f1e3;
+}
+.slower {
+  color: #97400d;
+  background: #ffead6;
+}
+.same {
+  color: #51625c;
+  background: #e4ece8;
+}
+.totalDelta {
+  gap: 4px;
+}
+.totalDelta .quicker {
+  color: white;
+  background: #067456;
+}
+.totalDelta .slower {
+  color: #823406;
+  background: #ffe2c6;
+}
+.rideReset {
+  border-top: 1px solid #d4e5dd;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 6px 13px;
+}
+.optionNotes {
+  font-size: 13px;
+  color: #47665d;
+  margin: 6px 0;
+}
+.optionNotes summary {
+  cursor: pointer;
+  line-height: 2;
+}
+@container (max-width:345px) {
+  .rideHead {
+    padding: 9px;
+    gap: 5px;
+  }
+  .rideHead b,
+  .pieceData b {
+    font-size: 15px;
+  }
+  .routePiece {
+    margin: 0 9px;
+  }
+  .pieceData {
+    gap: 7px;
+    font-size: 13px;
+  }
+  .modePick {
+    gap: 3px;
+    padding: 0 6px;
+    min-height: 38px;
+  }
+  .difference {
+    font-size: 12px;
+    padding: 3px 5px;
+  }
+}
+@container (max-width:290px) {
+  .rideHead > svg,
+  .modePick svg:first-child {
+    display: none;
+  }
+  .pieceData {
+    gap: 5px;
+  }
+  .pieceData b,
+  .rideHead b {
+    font-size: 14px;
+  }
+  .modePick {
+    padding: 0 4px;
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "version": 1,
+  "people": 2,
+  "places": {
+    "bridge": {
+      "name": "断桥残雪",
+      "type": "湖景",
+      "minutes": 50,
+      "price": 0,
+      "tip": "从北山街一侧上断桥，沿白堤向西走。清晨可在桥上望向宝石山，桥面人多时请在两侧停留。",
+      "poi": "B023B01EE6"
+    },
+    "moon": {
+      "name": "平湖秋月",
+      "type": "湖景",
+      "minutes": 65,
+      "price": 0,
+      "tip": "沿白堤走到孤山脚下，在临湖平台稍坐。从这里可以看见开阔的外西湖。",
+      "poi": "B023B024F8"
+    },
+    "lou": {
+      "name": "楼外楼（孤山路店）",
+      "type": "杭帮菜",
+      "minutes": 80,
+      "price": 168,
+      "tip": "孤山南麓的杭帮菜老店。可考虑东坡肉、龙井虾仁，两人用餐先少点几道，现场确认菜价。",
+      "poi": "B023B09325",
+      "reminder": "午市可能需要等位，出发前确认营业时间。"
+    },
+    "lotus": {
+      "name": "曲院风荷",
+      "type": "园林",
+      "minutes": 90,
+      "price": 0,
+      "tip": "沿栈道看湖湾与曲桥，春天以新绿为主。想少走路可只看靠近北山街的一段。",
+      "poi": "B023B0253E"
+    },
+    "fish": {
+      "name": "花港观鱼",
+      "type": "园林",
+      "minutes": 75,
+      "price": 0,
+      "tip": "从苏堤一侧进入，沿红鱼池和牡丹园慢走，留一点时间在湖边休息。",
+      "poi": "B023B023B2"
+    },
+    "tower": {
+      "name": "雷峰塔",
+      "type": "古迹",
+      "minutes": 75,
+      "price": 40,
+      "tip": "沿南岸到夕照山。登塔适合回望白堤与苏堤，建议提前核对当日末次入场。",
+      "poi": "B023B09LKR",
+      "reminder": "请在出发前确认售票时间和门票价格。"
+    },
+    "seal": {
+      "name": "西泠印社社址",
+      "type": "人文",
+      "minutes": 70,
+      "price": 0,
+      "tip": "沿孤山南坡看石刻、庭院与印学文化，雨天小心湿滑的石阶。",
+      "poi": "B023B09LU0"
+    },
+    "bai": {
+      "name": "白堤",
+      "type": "湖景",
+      "minutes": 45,
+      "price": 0,
+      "tip": "在杨柳与桃树间慢慢走，和断桥一起安排最顺路。",
+      "poi": "B0FFFTYEG4"
+    },
+    "ling": {
+      "name": "灵隐寺",
+      "type": "古迹",
+      "minutes": 115,
+      "price": 0,
+      "tip": "预留进景区和步行的时间，寺内保持安静。",
+      "poi": "B023B02842",
+      "reminder": "请提前核实实名预约、入园政策及开放时间。"
+    },
+    "fa": {
+      "name": "上天竺法喜讲寺",
+      "type": "古迹",
+      "minutes": 80,
+      "price": 10,
+      "tip": "寺院依山而建，门前和院内有台阶。穿舒适的鞋。",
+      "poi": "B023B02054"
+    },
+    "tea": {
+      "name": "中国茶叶博物馆",
+      "type": "展馆",
+      "minutes": 100,
+      "price": 0,
+      "tip": "双峰馆区，先看茶文化展陈，再沿茶田散步。",
+      "poi": "B023B13PFT",
+      "reminder": "请确认出行日是否开馆、是否需要预约。"
+    },
+    "green": {
+      "name": "绿茶餐厅（龙井路店）",
+      "type": "杭帮菜",
+      "minutes": 90,
+      "price": 95,
+      "tip": "与茶博馆同一片区域，适合游览前后坐下来吃饭。",
+      "poi": "B023B0BCMW"
+    },
+    "shan": {
+      "name": "山外山菜馆",
+      "type": "杭帮菜",
+      "minutes": 80,
+      "price": 148,
+      "tip": "玉泉路店，适合搭配植物园，菜品分量和当日供应请在店内确认。",
+      "poi": "B023B188H6"
+    },
+    "zhi": {
+      "name": "知味观（湖滨总店）",
+      "type": "小吃",
+      "minutes": 50,
+      "price": 58,
+      "tip": "想简单吃些杭州点心，可以选这里。与孤山有一段距离，请留意往返时间。",
+      "poi": "B0FFH154X7"
+    },
+    "garden": {
+      "name": "杭州植物园",
+      "type": "园林",
+      "minutes": 110,
+      "price": 10,
+      "tip": "沿水杉和林间步道游览，可根据体力缩短停留。",
+      "poi": "B023B09LTB"
+    },
+    "yue": {
+      "name": "岳王庙",
+      "type": "古迹",
+      "minutes": 65,
+      "price": 25,
+      "tip": "从北山街一侧到访，留时间读碑刻。",
+      "poi": "B0FFFDIGWR"
+    },
+    "long": {
+      "name": "长桥公园",
+      "type": "湖景",
+      "minutes": 45,
+      "price": 0,
+      "tip": "看雷峰塔与湖面同框，傍晚可在岸边散步。",
+      "poi": "B023B01EAA"
+    },
+    "jie": {
+      "name": "河坊街",
+      "type": "街区",
+      "minutes": 90,
+      "price": 0,
+      "tip": "边走边看老字号与手作小店。主街人多，可以绕到支巷休息。",
+      "poi": "B0FFF3DPR8"
+    },
+    "yu": {
+      "name": "南宋御街",
+      "type": "街区",
+      "minutes": 70,
+      "price": 0,
+      "tip": "沿街看看老建筑，给附近的小巷留点时间。",
+      "poi": "B0IA368WAJ"
+    },
+    "hu": {
+      "name": "胡雪岩旧居",
+      "type": "古迹",
+      "minutes": 80,
+      "price": 20,
+      "tip": "重点看木雕与庭院，核对售票时间后再前往。",
+      "poi": "B023B0284D"
+    },
+    "gu": {
+      "name": "鼓楼",
+      "type": "古迹",
+      "minutes": 35,
+      "price": 0,
+      "tip": "从城楼外侧欣赏旧城街巷。",
+      "poi": "B023B015D8"
+    },
+    "in": {
+      "name": "湖滨银泰 in77",
+      "type": "购物",
+      "minutes": 100,
+      "price": 0,
+      "tip": "在湖滨商圈休息、购物，步行到湖岸看日落。",
+      "poi": "B0FFIMEKW0"
+    },
+    "lu": {
+      "name": "新白鹿（西湖银泰店）",
+      "type": "杭帮菜",
+      "minutes": 75,
+      "price": 80,
+      "tip": "可以试试蛋黄鸡翅，热门时段提前问询等位时间。",
+      "poi": "B0FFF660T6"
+    },
+    "hang": {
+      "name": "杭州酒家",
+      "type": "杭帮菜",
+      "minutes": 85,
+      "price": 115,
+      "tip": "延安路店，游览湖滨之后品尝杭帮菜。",
+      "poi": "B023B1994H"
+    }
+  },
+  "id": "hangzhou",
+  "title": "杭州三日漫游",
+  "date": "2027-04-17",
+  "city": "杭州",
+  "adcode": "330100",
+  "notes": [
+    "示例旅行 · 费用为人均活动预算，未含住宿、交通和临时消费。",
+    "地点关联高德 POI。游玩时长、预算与到达目标为规划示例，未代为预约。",
+    "西湖沿岸步行较多，可在「调整行程」里选择轻松路线。"
+  ],
+  "days": [
+    {
+      "title": "西湖环湖漫步",
+      "start": 510,
+      "routes": [
+        {
+          "id": "classic",
+          "name": "经典环湖",
+          "desc": "从断桥走上白堤，沿苏堤前往南岸看雷峰塔。",
+          "slots": [
+            {
+              "id": "sunrise",
+              "options": [
+                "bridge",
+                "bai"
+              ],
+              "label": "晨游"
+            },
+            {
+              "id": "north",
+              "options": [
+                "moon",
+                "seal"
+              ]
+            },
+            {
+              "id": "lunch",
+              "options": [
+                "lou",
+                "shan",
+                "zhi"
+              ],
+              "label": "午餐"
+            },
+            {
+              "id": "pm",
+              "options": [
+                "lotus",
+                "yue"
+              ]
+            },
+            {
+              "id": "south",
+              "options": [
+                "fish"
+              ]
+            },
+            {
+              "id": "sunset",
+              "options": [
+                "tower",
+                "long"
+              ],
+              "label": "傍晚",
+              "at": 1020
+            }
+          ]
+        },
+        {
+          "id": "easy",
+          "name": "湖畔慢游",
+          "desc": "午后少走一段，直接乘车去南岸，在长桥看夕照。",
+          "slots": [
+            {
+              "id": "sunrise",
+              "options": [
+                "bridge",
+                "bai"
+              ],
+              "label": "晨游"
+            },
+            {
+              "id": "north",
+              "options": [
+                "moon",
+                "seal"
+              ]
+            },
+            {
+              "id": "lunch",
+              "options": [
+                "lou",
+                "shan",
+                "zhi"
+              ],
+              "label": "午餐"
+            },
+            {
+              "id": "south",
+              "options": [
+                "fish"
+              ],
+              "mode": "driving"
+            },
+            {
+              "id": "sunset",
+              "options": [
+                "long",
+                "tower"
+              ],
+              "label": "傍晚",
+              "at": 1020
+            }
+          ]
+        },
+        {
+          "id": "culture",
+          "name": "人文寻踪",
+          "desc": "印学与岳飞文化，午后乘车前往茶博馆。",
+          "slots": [
+            {
+              "id": "sunrise",
+              "options": [
+                "bridge",
+                "bai"
+              ],
+              "label": "晨游"
+            },
+            {
+              "id": "north",
+              "options": [
+                "seal",
+                "moon"
+              ]
+            },
+            {
+              "id": "lunch",
+              "options": [
+                "lou",
+                "shan"
+              ],
+              "label": "午餐"
+            },
+            {
+              "id": "pm",
+              "options": [
+                "yue"
+              ]
+            },
+            {
+              "id": "museum",
+              "options": [
+                "tea"
+              ],
+              "mode": "driving"
+            },
+            {
+              "id": "sunset",
+              "options": [
+                "tower",
+                "long"
+              ],
+              "label": "傍晚",
+              "at": 1020,
+              "mode": "driving"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "灵隐与龙井茶香",
+      "start": 540,
+      "routes": [
+        {
+          "id": "forest",
+          "name": "山林寻茶",
+          "desc": "上午访古刹，午后在茶田边休息。",
+          "slots": [
+            {
+              "id": "temple",
+              "options": [
+                "ling",
+                "fa"
+              ]
+            },
+            {
+              "id": "temple2",
+              "options": [
+                "fa"
+              ]
+            },
+            {
+              "id": "lunch",
+              "options": [
+                "green",
+                "shan"
+              ],
+              "label": "午餐",
+              "mode": "driving"
+            },
+            {
+              "id": "museum",
+              "options": [
+                "tea"
+              ]
+            },
+            {
+              "id": "dinner",
+              "options": [
+                "hang",
+                "zhi"
+              ],
+              "label": "晚餐",
+              "at": 1080,
+              "mode": "driving"
+            }
+          ]
+        },
+        {
+          "id": "easy",
+          "name": "茶园小憩",
+          "desc": "保留灵隐和茶博馆，减少上下山。",
+          "slots": [
+            {
+              "id": "temple",
+              "options": [
+                "ling",
+                "fa"
+              ]
+            },
+            {
+              "id": "lunch",
+              "options": [
+                "green",
+                "shan"
+              ],
+              "label": "午餐",
+              "mode": "driving"
+            },
+            {
+              "id": "museum",
+              "options": [
+                "tea"
+              ]
+            },
+            {
+              "id": "dinner",
+              "options": [
+                "hang",
+                "zhi"
+              ],
+              "label": "晚餐",
+              "at": 1080,
+              "mode": "driving"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "南宋旧街拾光",
+      "start": 570,
+      "routes": [
+        {
+          "id": "city",
+          "name": "老街寻味",
+          "desc": "步行穿过清河坊，最后回到湖滨。",
+          "slots": [
+            {
+              "id": "home",
+              "options": [
+                "hu",
+                "gu"
+              ]
+            },
+            {
+              "id": "walk",
+              "options": [
+                "jie",
+                "yu"
+              ]
+            },
+            {
+              "id": "lunch",
+              "options": [
+                "lu",
+                "zhi",
+                "hang"
+              ],
+              "label": "午餐"
+            },
+            {
+              "id": "shop",
+              "options": [
+                "in"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "easy",
+          "name": "旧城漫步",
+          "desc": "从鼓楼开始慢慢逛，以一顿杭帮菜收尾。",
+          "slots": [
+            {
+              "id": "home",
+              "options": [
+                "gu",
+                "hu"
+              ]
+            },
+            {
+              "id": "walk",
+              "options": [
+                "yu",
+                "jie"
+              ]
+            },
+            {
+              "id": "lunch",
+              "options": [
+                "lu",
+                "hang"
+              ],
+              "label": "午餐"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
